@@ -1,0 +1,456 @@
+{
+  "course": {
+    "title": "Complete Swift + macOS App Development Learning Course",
+    "version": "1.0.0",
+    "lastUpdated": "2024-01-15",
+    "totalHours": 190,
+    "description": "Comprehensive course taking learners from beginner to expert in Swift and macOS development",
+    "prerequisites": "None - starts from absolute beginner",
+    "targetAudience": "Anyone wanting to build macOS applications",
+    "learningOutcomes": [
+      "Master Swift programming language",
+      "Build production-ready macOS applications",
+      "Understand SwiftUI and AppKit frameworks",
+      "Implement data persistence and sync",
+      "Publish apps to Mac App Store",
+      "Apply professional development practices"
+    ]
+  },
+  "sections": [
+    {
+      "id": "01_beginner",
+      "title": "Beginner - Swift Fundamentals",
+      "duration": 40,
+      "difficulty": "beginner",
+      "prerequisites": [],
+      "modules": [
+        {
+          "id": "01_basics",
+          "title": "Swift Basics",
+          "duration": 3,
+          "topics": [
+            "Variables and constants",
+            "Data types",
+            "Operators",
+            "String interpolation"
+          ],
+          "hasExercises": true,
+          "hasSolutions": true
+        },
+        {
+          "id": "02_control-flow",
+          "title": "Control Flow",
+          "duration": 3,
+          "topics": [
+            "If statements",
+            "Switch statements",
+            "For loops",
+            "While loops",
+            "Control transfer"
+          ],
+          "hasExercises": true,
+          "hasSolutions": true
+        },
+        {
+          "id": "03_functions-and-closures",
+          "title": "Functions and Closures",
+          "duration": 4,
+          "topics": [
+            "Function syntax",
+            "Parameters and return values",
+            "Closures",
+            "Higher-order functions",
+            "map, filter, reduce"
+          ],
+          "hasExercises": true,
+          "hasSolutions": true
+        },
+        {
+          "id": "04_optionals-and-error-handling",
+          "title": "Optionals and Error Handling",
+          "duration": 4,
+          "topics": [
+            "Understanding optionals",
+            "Optional binding",
+            "Optional chaining",
+            "Error types",
+            "Do-catch statements"
+          ],
+          "hasExercises": true,
+          "hasSolutions": true
+        },
+        {
+          "id": "05_collections",
+          "title": "Collections",
+          "duration": 4,
+          "topics": [
+            "Arrays",
+            "Dictionaries",
+            "Sets",
+            "Collection methods"
+          ],
+          "hasExercises": true,
+          "hasSolutions": true
+        },
+        {
+          "id": "06_classes-structs-enums",
+          "title": "Classes, Structs, and Enums",
+          "duration": 5,
+          "topics": [
+            "Structures",
+            "Classes",
+            "Enumerations",
+            "Properties and methods",
+            "Value vs reference types"
+          ],
+          "hasExercises": true,
+          "hasSolutions": true
+        },
+        {
+          "id": "99_beginner_to_mac_apps",
+          "title": "Capstone: Your First Mac App",
+          "duration": 17,
+          "topics": [
+            "SwiftUI basics",
+            "App structure",
+            "State management",
+            "Building QuickNote app"
+          ],
+          "isCapstone": true,
+          "hasProject": true
+        }
+      ]
+    },
+    {
+      "id": "02_intermediate",
+      "title": "Intermediate - Advanced Swift Features",
+      "duration": 30,
+      "difficulty": "intermediate",
+      "prerequisites": ["01_beginner"],
+      "modules": [
+        {
+          "id": "01_protocols-and-generics",
+          "title": "Protocols and Generics",
+          "duration": 8,
+          "topics": [
+            "Protocol-oriented programming",
+            "Protocol extensions",
+            "Generic types",
+            "Type constraints",
+            "Associated types"
+          ],
+          "hasExercises": true,
+          "hasSolutions": true
+        },
+        {
+          "id": "02_concurrency-basics",
+          "title": "Concurrency Basics",
+          "duration": 8,
+          "topics": [
+            "Async/await",
+            "Tasks",
+            "Actors",
+            "Structured concurrency"
+          ],
+          "hasExercises": true,
+          "hasSolutions": true
+        },
+        {
+          "id": "03_testing-and-debugging",
+          "title": "Testing and Debugging",
+          "duration": 7,
+          "topics": [
+            "XCTest framework",
+            "Unit testing",
+            "LLDB debugger",
+            "Instruments"
+          ],
+          "hasExercises": true,
+          "hasSolutions": true
+        },
+        {
+          "id": "04_networking-and-json",
+          "title": "Networking and JSON",
+          "duration": 7,
+          "topics": [
+            "URLSession",
+            "Codable protocol",
+            "JSON parsing",
+            "Async networking"
+          ],
+          "hasExercises": true,
+          "hasSolutions": true
+        }
+      ]
+    },
+    {
+      "id": "03_mac-apps",
+      "title": "Mac Apps - macOS Development Mastery",
+      "duration": 80,
+      "difficulty": "intermediate",
+      "prerequisites": ["01_beginner", "02_intermediate"],
+      "modules": [
+        {
+          "id": "01_swiftui-vs-appkit",
+          "title": "SwiftUI vs AppKit",
+          "duration": 4,
+          "topics": [
+            "When to use each framework",
+            "Interoperability",
+            "Migration strategies"
+          ],
+          "hasExercises": true
+        },
+        {
+          "id": "02_app-lifecycle-and-architecture",
+          "title": "App Lifecycle and Architecture",
+          "duration": 5,
+          "topics": [
+            "macOS app lifecycle",
+            "Architectural patterns",
+            "State management"
+          ],
+          "hasExercises": true
+        },
+        {
+          "id": "03_windows-and-views",
+          "title": "Windows and Views",
+          "duration": 5,
+          "topics": [
+            "Window management",
+            "View hierarchies",
+            "Window positioning"
+          ],
+          "hasExercises": true
+        },
+        {
+          "id": "04_menus-toolbar-shortcuts",
+          "title": "Menus, Toolbars, and Shortcuts",
+          "duration": 5,
+          "topics": [
+            "Menu bar structure",
+            "Toolbars",
+            "Keyboard shortcuts",
+            "Context menus"
+          ],
+          "hasExercises": true
+        },
+        {
+          "id": "05_data-persistence",
+          "title": "Data Persistence",
+          "duration": 5,
+          "topics": [
+            "UserDefaults",
+            "File system access",
+            "JSON persistence",
+            "Security scoped bookmarks"
+          ],
+          "hasExercises": true
+        },
+        {
+          "id": "06_coredata-and-cloudkit",
+          "title": "CoreData and CloudKit",
+          "duration": 6,
+          "topics": [
+            "Core Data fundamentals",
+            "CloudKit integration",
+            "Data syncing",
+            "Conflict resolution"
+          ],
+          "hasExercises": true
+        },
+        {
+          "id": "07_entitlements-sandboxing",
+          "title": "Entitlements and Sandboxing",
+          "duration": 5,
+          "topics": [
+            "App sandboxing",
+            "Entitlements",
+            "Security best practices"
+          ],
+          "hasExercises": true
+        },
+        {
+          "id": "08_notarization-and-distribution",
+          "title": "Notarization and Distribution",
+          "duration": 5,
+          "topics": [
+            "Code signing",
+            "Notarization process",
+            "App Store submission",
+            "TestFlight"
+          ],
+          "hasExercises": true
+        },
+        {
+          "id": "09_performance-and-instruments",
+          "title": "Performance and Instruments",
+          "duration": 5,
+          "topics": [
+            "Profiling with Instruments",
+            "Memory management",
+            "CPU optimization",
+            "Battery efficiency"
+          ],
+          "hasExercises": true
+        },
+        {
+          "id": "10_accessibility-and-localization",
+          "title": "Accessibility and Localization",
+          "duration": 5,
+          "topics": [
+            "VoiceOver support",
+            "Keyboard navigation",
+            "Localization",
+            "Multiple languages"
+          ],
+          "hasExercises": true
+        },
+        {
+          "id": "practice-projects",
+          "title": "Practice Projects",
+          "duration": 30,
+          "isProject": true,
+          "projects": [
+            {
+              "name": "Simple Note App",
+              "duration": 10,
+              "description": "Document-based note app with JSON storage and iCloud sync"
+            },
+            {
+              "name": "Productivity Timer",
+              "duration": 10,
+              "description": "Pomodoro timer with menu bar integration and notifications"
+            },
+            {
+              "name": "Status Bar Utility",
+              "duration": 10,
+              "description": "Menu bar app with system integration and global hotkeys"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "04_advanced",
+      "title": "Advanced - Expert-Level Topics",
+      "duration": 40,
+      "difficulty": "advanced",
+      "prerequisites": ["01_beginner", "02_intermediate", "03_mac-apps"],
+      "modules": [
+        {
+          "id": "01_design-patterns",
+          "title": "Design Patterns",
+          "duration": 8,
+          "topics": [
+            "Classic patterns",
+            "Swift-specific patterns",
+            "Architectural patterns",
+            "Dependency injection"
+          ],
+          "hasExercises": true
+        },
+        {
+          "id": "02_concurrency-deep-dive",
+          "title": "Concurrency Deep Dive",
+          "duration": 10,
+          "topics": [
+            "Task groups",
+            "Custom executors",
+            "Performance optimization",
+            "Testing concurrent code"
+          ],
+          "hasExercises": true
+        },
+        {
+          "id": "03_swift-packages-and-ci",
+          "title": "Swift Packages and CI/CD",
+          "duration": 8,
+          "topics": [
+            "Swift Package Manager",
+            "Package creation",
+            "GitHub Actions",
+            "Automated testing"
+          ],
+          "hasExercises": true
+        },
+        {
+          "id": "04_security-and-privacy",
+          "title": "Security and Privacy",
+          "duration": 7,
+          "topics": [
+            "Keychain storage",
+            "Encryption",
+            "OAuth",
+            "Privacy manifests"
+          ],
+          "hasExercises": true
+        },
+        {
+          "id": "05_swift-compiler-optimization",
+          "title": "Swift Compiler Optimization",
+          "duration": 7,
+          "topics": [
+            "Compilation modes",
+            "Build optimization",
+            "Binary size reduction",
+            "Swift IL"
+          ],
+          "hasExercises": true
+        }
+      ]
+    }
+  ],
+  "extras": [
+    {
+      "id": "cheat-sheets",
+      "title": "Swift Cheat Sheets",
+      "description": "Quick reference for Swift syntax and patterns"
+    },
+    {
+      "id": "learning-plan",
+      "title": "12-Week Learning Plan",
+      "description": "Structured study plan for 3-month mastery"
+    },
+    {
+      "id": "resources",
+      "title": "Learning Resources",
+      "description": "Curated links to docs, books, videos, and communities"
+    }
+  ],
+  "recommendedPath": {
+    "duration": "12 weeks",
+    "hoursPerWeek": "10-12",
+    "milestones": [
+      {
+        "week": 4,
+        "achievement": "First Mac app completed",
+        "section": "01_beginner"
+      },
+      {
+        "week": 8,
+        "achievement": "API integration mastered",
+        "section": "02_intermediate"
+      },
+      {
+        "week": 12,
+        "achievement": "Published Mac app",
+        "section": "03_mac-apps"
+      }
+    ]
+  },
+  "firstThreeLessons": [
+    {
+      "path": "01_beginner/01_basics/",
+      "rationale": "Foundation - Learn Swift variables, types, and operators in 3 hours"
+    },
+    {
+      "path": "01_beginner/02_control-flow/",
+      "rationale": "Decision making - Master if statements, loops, and program flow in 3 hours"
+    },
+    {
+      "path": "01_beginner/03_functions-and-closures/",
+      "rationale": "Code organization - Write reusable functions and use closures in 4 hours"
+    }
+  ]
+}
